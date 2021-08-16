@@ -1,1 +1,1 @@
-### Technical changes
+### Technical changes in Piwigo
