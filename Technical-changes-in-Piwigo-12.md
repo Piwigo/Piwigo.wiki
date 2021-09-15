@@ -55,3 +55,7 @@ And this does not causes any errors as you test if $my_variable exists.
   {/if}
 ```
 Of course, if your variable always have a value, it doesn't need to be tested.
+
+## End of upload
+
+At the end of an upload, call the new `pwg.images.uploadCompleted` method. It will force Piwigo to empty the lounge immediately and plugins will use the appropriate new trigger `ws_images_uploadCompleted` (with the provided list of image_ids) to know if they have something to do with it. Think about a plugin like Smart Albums, that needs to check if new photos must be added to a smart album...
