@@ -2,3 +2,4 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 
 ## Technical changes in versions
  - [Technical changes in Piwigo 12](https://github.com/Piwigo/Piwigo/wiki/Technical-changes-in-Piwigo-12)
+ - [Technical changes in Piwigo 13](https://github.com/Piwigo/Piwigo/wiki/Technical-changes-in-Piwigo-13)
