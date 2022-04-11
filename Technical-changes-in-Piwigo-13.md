@@ -10,10 +10,30 @@ The classes are specific to the page displayed and look like this: `class="secti
 
 The data-infos uses the same information but as JSON with key/value for selecting: `data-infos="{"section":"categories","category_id":"39","image_id":"143"}"`
 
-To select page with javascript something like this can be done (on the right is the console output):
+Using the plugin statistics here is an example of what can be seleted using javascript: 
+```
+<script>
+window.onload = function(e){ 
+  var body = document.getElementsByTagName('Body');
+  var json = JSON.parse(body[0].dataset.infos);
 
-![image](https://user-images.githubusercontent.com/54360213/162386965-6b1982a4-0da9-45fd-8c86-16388870efd1.png)
-![image](https://user-images.githubusercontent.com/54360213/162386597-2ca7faca-9bb2-4722-b0bf-a77f99e0847d.png)
+  var section = json.section;
+  console.log(section);
+
+  var category_id= json.category_id;
+  console.log("category_id = " + category_id);
+
+  var image_id= json.image_id;
+  console.log("image_id = " +image_id);
+
+  if(json.section = 'tags'){
+    var tag_id= json.tag_ids[0];
+    console.log("tag_id = " + tag_id);
+  }
+}
+</script>
+```
+
 
 
 
