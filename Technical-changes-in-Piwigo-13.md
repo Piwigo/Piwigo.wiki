@@ -20,13 +20,13 @@ window.onload = function(e){
   var section = json.section;
   console.log(section);
 
-  var category_id= json.category_id;
+  var category_id = json.category_id;
   console.log("category_id = " + category_id);
 
   var image_id= json.image_id;
   console.log("image_id = " +image_id);
 
-  if(json.section = 'tags'){
+  if(json.section == 'tags'){
     var tag_id= json.tag_ids[0];
     console.log("tag_id = " + tag_id);
   }
