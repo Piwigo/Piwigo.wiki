@@ -4,7 +4,7 @@ Classes and dataset have been added to the body tag of the gallery HTML.
 These classes and data allow specific pages to be selected when customising with CSS and Javascript. It will not appear in themes that have their own _header.tpl_ unless `class="{foreach from=$BODY_CLASSES item=class}{$class} {/foreach}" data-infos={$BODY_DATA}` is added to the body tag.
 
 It should look something like this:
-`<body id="{$BODY_ID}" class="{foreach from=$BODY_CLASSES item=class}{$class} {/foreach}"  data-infos={$BODY_DATA}>`
+`<body id="{$BODY_ID}" class="{foreach from=$BODY_CLASSES item=class}{$class} {/foreach}"  data-infos="{$BODY_DATA}">`
 
 The classes are specific to the page displayed and look like this: `class="section-categories category-39 image-143 "`
 
