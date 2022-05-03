@@ -44,3 +44,23 @@ If theme developers also want to support SVG files, they will need to add this c
 This is necessary if you modified the default ```picture_content.tpl``` file for your theme otherwise, if your theme inherits the default theme, you can leave it as it is.
 
 See this [commit](https://github.com/Piwigo/Piwigo/commit/c4c950c1c841c2bb8e932d6fee8febdb841bcd4f) as an example of what we did for the default theme.
+
+The same is true for navigation buttons in the gallery if your next picture is an SVG, it needs to be displayed properly.
+
+For the previous image you'll need to add the following condition
+```
+{if $previous.is_svg}{$previous.path}
+```
+And add a class to the img using 
+```
+class="{if $previous.is_svg}svgImg{/if}"
+```
+
+Same for the next image.
+```
+{if $next.is_svg}{$next.path}
+```
+And add a class to the img using
+```
+class="{if $next.is_svg}svgImg{/if}"
+```
