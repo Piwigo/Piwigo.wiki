@@ -41,6 +41,6 @@ If theme developers also want to support SVG files, they will need to add this c
 ```
 {if $current.is_svg}src="{$current.path}"
 ```
-This is necessary if you modified the default ```picture_content.tpl``` file for your theme otherwise, if your theme inherit the default theme, you can leave it as it is.
+This is necessary if you modified the default ```picture_content.tpl``` file for your theme otherwise, if your theme inherits the default theme, you can leave it as it is.
 
-See this [commit](https://github.com/Piwigo/Piwigo/commit/c4c950c1c841c2bb8e932d6fee8febdb841bcd4f) to have an example of what we did for the default theme.
+See this [commit](https://github.com/Piwigo/Piwigo/commit/c4c950c1c841c2bb8e932d6fee8febdb841bcd4f) as an example of what we did for the default theme.
