@@ -64,3 +64,5 @@ And add a class to the img using
 ```
 class="{if $next.is_svg}svgImg{/if}"
 ```
+
+We also ask our plugin developers to verify their plugins if they add modification to the pictures visualization in the gallery.
