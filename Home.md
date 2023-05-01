@@ -1,8 +1,4 @@
-We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we're trying Github wiki _as a test_ (summer 2021). The idea for now is to have the developer documentation here, separated from the user documentation.
-
-## Technical changes in versions
- - [Technical changes in Piwigo 12](https://github.com/Piwigo/Piwigo/wiki/Technical-changes-in-Piwigo-12)
- - [Technical changes in Piwigo 13](https://github.com/Piwigo/Piwigo/wiki/Technical-changes-in-Piwigo-13)
+We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we're moving its "dev" content here on Github wiki. We plan to have a new separated system from the user documentation.
 
 ## Extension coding: plugins & themes
 
@@ -12,3 +8,16 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 * [[Use a source code manager for your extension]]
 * [[How to create a theme]]
 * [[Migrate a plugin from Piwigo.org SVN to Github]]
+
+## Technical changes in versions
+ - [[Technical changes in Piwigo 13]]
+ - [[Technical changes in Piwigo 12]]
+ - [[Technical changes in Piwigo 11]]
+ - [[Technical changes in Piwigo 2.10]]
+ - [[Technical changes in Piwigo 2.8]]
+ - [[Technical changes in Piwigo 2.7]]
+ - [[Technical changes in Piwigo 2.6]]
+ - [[Technical changes in Piwigo 2.5]]
+ - [[Technical changes in Piwigo 2.4]]
+ - [[Technical changes in Piwigo 2.3]]
+ - [[Technical changes in Piwigo 2.2]]
