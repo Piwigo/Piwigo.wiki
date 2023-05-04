@@ -6,6 +6,7 @@ Here is the Piwigo developper documentation. We plan to have a new separated sys
 * [[Branches and releases]]
 * [[Git workflow and best pratices]]
 * [[Database upgrade]]
+* Technical changes in Piwigo version [[13|Technical changes in Piwigo 13]] / [[12|Technical changes in Piwigo 12]] / [[11|Technical changes in Piwigo 11]] / [[2.10|Technical changes in Piwigo 2.10]] / [[2.8|Technical changes in Piwigo 2.8]] / [[2.7|Technical changes in Piwigo 2.7]] / [[2.6|Technical changes in Piwigo 2.6]] / [[2.5|Technical changes in Piwigo 2.5]] / [[2.4|Technical changes in Piwigo 2.4]] / [[2.3|Technical changes in Piwigo 2.3]] / [[2.2|Technical changes in Piwigo 2.2]]
 * [[Send emails with Piwigo]]
 
 ## Extension coding: plugins & themes
@@ -24,16 +25,3 @@ Here is the Piwigo developper documentation. We plan to have a new separated sys
 * [[pwg.images.addSimple]]
 * [[pwg.images.add and pwg.images.addChunk]]
 * [[pwg.images.upload]]
-
-## Technical changes in versions
- - [[Technical changes in Piwigo 13]]
- - [[Technical changes in Piwigo 12]]
- - [[Technical changes in Piwigo 11]]
- - [[Technical changes in Piwigo 2.10]]
- - [[Technical changes in Piwigo 2.8]]
- - [[Technical changes in Piwigo 2.7]]
- - [[Technical changes in Piwigo 2.6]]
- - [[Technical changes in Piwigo 2.5]]
- - [[Technical changes in Piwigo 2.4]]
- - [[Technical changes in Piwigo 2.3]]
- - [[Technical changes in Piwigo 2.2]]
