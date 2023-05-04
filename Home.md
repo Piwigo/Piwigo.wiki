@@ -3,6 +3,7 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 ## General
 
 * [[Coding guidelines]]
+* [[Branches and releases]]
 
 ## Extension coding: plugins & themes
 
