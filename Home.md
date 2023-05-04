@@ -17,7 +17,7 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 
 ## Web API
 
-* [[Piwigo Web API] introduction
+* [[Piwigo Web API]] introduction
 * [[pwg.images.addSimple]]
 * [[pwg.images.add and pwg.images.addChunk]]
 * [[pwg.images.upload]]
