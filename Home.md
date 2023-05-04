@@ -4,6 +4,7 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 
 * [[Coding guidelines]]
 * [[Branches and releases]]
+* [[Git workflow and best pratices]]
 
 ## Extension coding: plugins & themes
 
