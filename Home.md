@@ -15,6 +15,13 @@ We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we'
 * [[How to create a theme]]
 * [[Migrate a plugin from Piwigo.org SVN to Github]]
 
+## Web API
+
+* [[Piwigo Web API] introduction
+* [[pwg.images.addSimple]]
+* [[pwg.images.add and pwg.images.addChunk]]
+* [[pwg.images.upload]]
+
 ## Technical changes in versions
  - [[Technical changes in Piwigo 13]]
  - [[Technical changes in Piwigo 12]]
