@@ -1,4 +1,4 @@
-We already have a [documentation on piwigo.org](https://piwigo.org/doc/) but we're moving its "dev" content here on Github wiki. We plan to have a new separated system from the user documentation.
+Here is the Piwigo developper documentation. We plan to have a new separated system from the user documentation.
 
 ## General
 
