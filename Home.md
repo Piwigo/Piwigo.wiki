@@ -3,6 +3,7 @@ Here is the Piwigo developper documentation. We plan to have a new separated sys
 ## General
 
 * [[Coding guidelines]]
+* [[Security and coding]]
 * [[Branches and releases]]
 * [[Git workflow and best pratices]]
 * [[Database upgrade]]
