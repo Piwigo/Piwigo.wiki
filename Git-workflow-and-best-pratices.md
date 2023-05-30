@@ -25,7 +25,7 @@ model](http://nvie.com/posts/a-successful-git-branching-model). But with
 important changes because of our way to work and the translation
 process.
 
-![git-workflow-by-mistic](https://user-images.githubusercontent.com/9326959/236259299-a0110489-354a-4a0b-9d8d-c1a6dbed346c.png)
+![Piwigo-git-flow](https://github.com/Piwigo/Piwigo/assets/9326959/6076f2fc-f669-4c82-9431-32cac9905285)
 
 **Don't worry** it's simpler that it appears.
 
