@@ -38,6 +38,7 @@ Also add the elseif condition after thumbnails section :
  <div class="titrePage{if isset($chronology.TITLE)} calendarTitleBar{/if}">
         <ul class="categoryActions">
 +{if isset($SEARCH_IN_SET_ACTION) and $SEARCH_IN_SET_ACTION}
++    {combine_css path="themes/default/vendor/fontello/css/fontello.css" order=-10}
 +    <li id="cmdSearchInSet"><a href="{$SEARCH_IN_SET_URL}" title="{'Search in this set'|translate}" class="pwg-state-default pwg-button">
 +      <span class="pwg-icon pwg-icon-search-folder"></span><span class="pwg-button-text">{'Search in this set'|translate}</span>
 +    </a></li>
