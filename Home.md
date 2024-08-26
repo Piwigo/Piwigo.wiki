@@ -1,4 +1,4 @@
-Here is the Piwigo developper documentation. We plan to have a new separated system from the user documentation.
+Here is the Piwigo developper documentation. We also have a [documentation dedicated to users](https://doc.piwigo.org).
 
 ## General
 
