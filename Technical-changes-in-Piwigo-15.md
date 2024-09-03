@@ -1,3 +1,7 @@
+## Avoid search engines to follow search links
+
+Piwigo 14 introduced the "search in set" button/icon. Unfortunately it is followed by search engine robots and then indexed. In commit https://github.com/Piwigo/Piwigo/commit/b6789d4de9f701f4de01ae2ede439f413a4044a5 we ask robots to avoid indexing the search pages, but it would also be good to ask them to not follow links. If your theme has an `index.tpl` template, add ` rel="nofollow"` on icon link and button link.
+
 ## How to integrate a browsers built-in PDF reader to a theme
 
 This is for themes that don't inherit picture.tpl or picture_content.tpl from default. 
