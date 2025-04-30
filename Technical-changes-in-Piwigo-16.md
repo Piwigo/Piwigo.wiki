@@ -14,7 +14,7 @@ $themeconf = array(
 ```
 
 ## Moving save buttons to bottom bar
-The save buttons on all piwigo admin pages have been moved to a bar at the bottom of the page. To replicate this here is the base html used for the save buttons:
+The save buttons on all piwigo admin pages have been moved to a bar at the bottom of the page. To replicate this here is the base html used for the save buttons, this is put inside the ```<form>``` element of the page:
 ```
   <div class="savebar-footer">
     <div class="savebar-footer-start">
