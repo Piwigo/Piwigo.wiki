@@ -12,3 +12,53 @@ $themeconf = array(
   'use_standard_pages' => true
 );
 ```
+
+## Moving save buttons to bottom bar
+The save buttons on all piwigo admin pages have been moved to a bar at the bottom of the page. To replicate this here is the base html used for the save buttons:
+```
+  <div class="savebar-footer">
+    <div class="savebar-footer-start">
+    </div>
+    <div class="savebar-footer-end">
+
+{if isset($save_success)}
+      <div class="savebar-footer-block">
+        <div class="badge info-message">
+          <i class="icon-ok"></i>{$save_success}
+        </div>
+      </div>
+{/if}
+    
+      <div class="savebar-footer-block">
+        <button class="buttonLike"  type="submit" name="submit"><i class="icon-floppy"></i> {'Save Settings'|@translate}</button>
+      </div>
+    </div>
+  </div>
+```
+
+in the div ```savebar-footer-start``` other elements can be added like a secondary button, each element uses a div called ```savebar-footer-block```
+```
+      <div class="savebar-footer-start">
+        <div class="savebar-footer-block">
+{if isset($U_JUMPTO)}
+          <a class="savebar-see-out" href="{$U_JUMPTO}" ><i class="icon-left-open"></i>{'Open in gallery'|@translate}</a>
+{else}
+          <a class="savebar-see-out tiptip disabled" href="#" title="{'You don\'t have access to this photo'|translate}"><i class="icon-left-open"></i>{'Open in gallery'|translate}</a>
+{/if}
+        </div>
+      </div>
+```
+
+For the success message, the changes need to be made in the php file, from this:
+```
+$page['infos'][] = l10n('Your configuration settings are saved');
+```
+
+To this:
+```
+  $template->assign(
+    array(
+      'save_success' => l10n('Your configuration settings are saved'),
+    )
+  );
+```
