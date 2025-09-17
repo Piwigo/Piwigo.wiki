@@ -62,3 +62,14 @@ To this:
     )
   );
 ```
+
+## Smarty 5
+
+On `foreach` the `item=` and `key=` parameters must be followed by `varialbe_name`, not `$variable_name`. Replace:
+```
+{foreach from=$items item=$item key=$key}
+```
+by
+```
+{foreach from=$items item=item key=key}
+```
