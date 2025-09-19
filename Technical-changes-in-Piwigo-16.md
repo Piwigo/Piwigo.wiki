@@ -73,3 +73,6 @@ by
 ```
 {foreach from=$items item=item key=key}
 ```
+
+
+For more details on changes, check the official guide: [Upgrading from v4 to v5](https://smarty-php.github.io/smarty/stable/upgrading/)
