@@ -79,6 +79,7 @@ install/update from http://piwigo.org/ext.
 | activable              | true                           | If you don't want your theme to be activable, set this value to *false* (this can be useful for parent themes adding only information on the layout)                    |
 | load_parent_local_head | true                           | If you don't want this theme to load its parent local head, set this value to *false*                                                                                   |
 | load_parent_css        | true                           | If you don't want this theme to load its parent theme.css, set this value to *false*                                                                                    |
+| use_standard_pages     | false                          | If you want to use the standard pages design, set this value to *true*. If this is set to *true* you don't need to create login, register, forgotten password or profile pages.
 
 ### theme.css
 
