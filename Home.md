@@ -21,6 +21,7 @@ Here is the Piwigo developper documentation. We also have a [documentation dedic
 * [[How to create a theme]]
 * [[Migrate a plugin from Piwigo.org SVN to Github]]
 * [[Compilation of personal plugins]]
+* [[Publishing an extension]]
 
 ## Web API
 
