@@ -6,6 +6,22 @@ A Piwigo plugin depends on Piwigo core. It relies on Piwigo core functions and i
 
 Even if you don't publish your plugin on PEM, please understand that your Piwigo must still be compatible with GPLv2 license. If you create a plugin for a client of yours, you have to publish is under a GPL-compatible license.
 
+## Security and code review
+
+An extension published on piwigo.org must contain all the code it executes. This is what allows us to review extensions and lets users know what they install.
+
+**Allowed:** downloading or using external resources that are pure data (images, map tiles, JSON, CSV files, etc.) and calling external APIs. Please mention in the extension description which external services are contacted and why.
+
+**Forbidden:** downloading or loading code to be executed, on the server or in the browser. This includes:
+
+- downloading PHP, JavaScript, WebAssembly or Smarty templates and running them (`include`, `require`, `eval`, etc.);
+- loading JavaScript libraries from a CDN or a third-party server instead of bundling them in the extension. The only exception is the official script of an external service that can only be loaded from its provider (e.g. a maps or captcha API);
+- fetching "data" that is actually interpreted as instructions (a list of commands, `unserialize()` on remote content, etc.).
+
+Code must be readable: obfuscated code is not accepted.
+
+An extension that breaks these rules will be considered malicious, whatever the intent, and removed from piwigo.org. If in doubt, [ask us](https://piwigo.org/contact) before publishing.
+
 ## Actual publishing
 
 Once you extension is ready you can publish it via the <a href="https://piwigo.org/ext/" target="blank"> Piwigo extension manager</a> (PEM).
