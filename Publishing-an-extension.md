@@ -22,6 +22,17 @@ Code must be readable: obfuscated code is not accepted.
 
 An extension that breaks these rules will be considered malicious, whatever the intent, and removed from piwigo.org. If in doubt, [ask us](https://piwigo.org/contact) before publishing.
 
+## One extension, one directory
+
+In Piwigo, the directory name is the identity of an extension. An extension must have its own directory and its own name: it must never be distributed as a replacement for the files of another extension.
+
+This applies to:
+
+- forks: if you publish a modified version of someone else's extension, give it a new name and a new directory;
+- "Pro" or extended editions, even if you are the author of both editions, and even if the other edition is distributed outside piwigo.org.
+
+Administrators must be able to know which code is running on their Piwigo and where it comes from. It also prevents an update from piwigo.org from overwriting the other edition. Reusing the configuration of the other extension is fine.
+
 ## Actual publishing
 
 Once you extension is ready you can publish it via the <a href="https://piwigo.org/ext/" target="blank"> Piwigo extension manager</a> (PEM).
