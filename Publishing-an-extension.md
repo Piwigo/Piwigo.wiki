@@ -8,6 +8,8 @@ Even if you don't publish your plugin on PEM, please understand that your Piwigo
 
 ## Security and code review
 
+[You are responsible for the code you publish](https://github.com/Piwigo/Piwigo/wiki/Coding-guidelines#you-are-responsible-for-your-code), whatever the tool you used to write it. Please also read [[Security and coding]].
+
 An extension published on piwigo.org must contain all the code it executes. This is what allows us to review extensions and lets users know what they install.
 
 **Allowed:** downloading or using external resources that are pure data (images, map tiles, JSON, CSV files, etc.) and calling external APIs. Please mention in the extension description which external services are contacted and why.
