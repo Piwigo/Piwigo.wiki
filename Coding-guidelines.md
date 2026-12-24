@@ -1,3 +1,17 @@
+## You are responsible for your code
+
+This applies to any code you share with the Piwigo community: a plugin, a theme, a pull request or a patch.
+
+You are free to use the tools you want, including AI assistants. But whatever the tool, you are the author and you are responsible for the result. You must be able to:
+
+- explain what your code does and why you wrote it this way;
+- fix it when it breaks;
+- handle bug and security reports.
+
+If you can't explain a part of your code, don't publish it yet. It works on your screen, but a security issue is not visible on the screen.
+
+If you use an AI assistant, give it our [piwigo-skills](https://github.com/Piwigo/piwigo-skills): it will know the Piwigo conventions.
+
 ## Editor Settings
 
 * <u>Tabs vs Spaces</u>: use spaces to indent. Do not use tabs.
